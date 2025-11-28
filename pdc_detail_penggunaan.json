@@ -1,0 +1,9 @@
+[
+  {
+    "name": "pdc_detail_penggunaan",
+    "policy": "OR('SekolahMSP.member','DinasMSP.member')",
+    "requiredPeerCount": 1,
+    "maxPeerCount": 3,
+    "blockToLive": 0
+  }
+]
